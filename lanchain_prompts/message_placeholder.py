@@ -15,4 +15,4 @@ with open("chat_history.txt") as f:
 
 prompt = chat_template.invoke({"chat_history": chat_history, "query": "Where is my refund?"})
 print(prompt)                          # final messages list dekhne ke liye
-print(model.invoke(prompt).content)    # video me sirf print kiya tha, ye bonus hai
+print(model.invoke(prompt).content)    #response bhi dikha deta h chatbot ka
